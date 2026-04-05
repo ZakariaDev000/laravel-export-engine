@@ -1,0 +1,45 @@
+{
+    "name": "zakariadev000/laravel-export-engine",
+    "description": "Export any Eloquent model to CSV, Excel, PDF with a fluent API — columns, filters, formatters, relations, queue support",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "export", "csv", "excel", "pdf", "eloquent"],
+    "authors": [
+        {
+            "name": "Zakaria Kone",
+            "email": "contact@zakaria-kone.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "ZakariaDev\\ExportEngine\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ZakariaDev\\ExportEngine\\Tests\\": "tests/"
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^12.0|^13.0",
+        "openspout/openspout": "^4.0",
+        "barryvdh/laravel-dompdf": "^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "ZakariaDev\\ExportEngine\\ExportEngineServiceProvider"
+            ],
+            "aliases": {
+                "Export": "ZakariaDev\\ExportEngine\\Facades\\Export"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
